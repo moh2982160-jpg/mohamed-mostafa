@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+  <meta name="description" content="Mohamed Mostafa - Developer, Programmer and Technology Enthusiast.">
+  <title>Mohamed Mostafa | Official Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-logo">MM<span>.</span></div>
+    <div class="loader-line"><span></span></div>
+    <p>MOHAMED MOSTAFA</p>
+  </div>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="noise"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="header">
+    <a href="#home" class="brand">MM<span>.</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="#about" data-ar="من أنا" data-en="About">من أنا</a>
+      <a href="#projects" data-ar="مشروعاتي" data-en="Projects">مشروعاتي</a>
+      <a href="#skills" data-ar="مهاراتي" data-en="Skills">مهاراتي</a>
+      <a href="#contact" data-ar="تواصل معي" data-en="Contact">تواصل معي</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="language-btn" id="languageBtn">EN</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <div class="availability">
+          <span class="pulse-dot"></span>
+          <span data-ar="أبني أفكارًا تتحول إلى واقع" data-en="Turning ideas into reality">أبني أفكارًا تتحول إلى واقع</span>
+        </div>
+
+        <p class="eyebrow" data-ar="مرحبًا، أنا" data-en="HELLO, I'M">مرحبًا، أنا</p>
+        <h1>Mohamed<br><span class="gradient-text">Mostafa.</span></h1>
+
+        <div class="profession">
+          <span data-ar="مطور ومبرمج" data-en="Developer & Programmer">مطور ومبرمج</span>
+          <span class="profession-divider">/</span>
+          <span id="changingWord">Creative Thinker</span>
+        </div>
+
+        <p class="hero-description"
+           data-ar="أصنع تجارب رقمية وأطور مشروعات تقنية تجمع بين الإبداع والتكنولوجيا، وأسعى لتحويل الأفكار الطموحة إلى منتجات حقيقية."
+           data-en="I build digital experiences and develop technology projects that combine creativity and innovation, turning ambitious ideas into real products.">
+          أصنع تجارب رقمية وأطور مشروعات تقنية تجمع بين الإبداع والتكنولوجيا، وأسعى لتحويل الأفكار الطموحة إلى منتجات حقيقية.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <span data-ar="اكتشف مشروعاتي" data-en="Explore My Work">اكتشف مشروعاتي</span>
+            <span>↗</span>
+          </a>
+          <a href="#contact" class="btn btn-outline" data-ar="تواصل معي" data-en="Contact Me">تواصل معي</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="#contact">Contact ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-image-wrap">
+          <div class="image-glow"></div>
+          <img id="heroImage"
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=85"
+            alt="Technology and innovation"
+            class="hero-image">
+          <div class="image-overlay"></div>
+        </div>
+
+        <div class="floating-card card-top">
+          <span class="floating-icon">✦</span>
+          <div>
+            <strong>Creative Mind</strong>
+            <small>Think. Build. Create.</small>
+          </div>
+        </div>
+
+        <div class="floating-card card-bottom">
+          <span class="code-icon">&lt;/&gt;</span>
+          <div>
+            <strong>Developer</strong>
+            <small>Always learning</small>
+          </div>
+        </div>
+
+        <div class="hero-number">01 <span>— PORTFOLIO</span></div>
+      </div>
+
+      <div class="hero-bottom">
+        <span data-ar="مرر لاكتشاف المزيد" data-en="SCROLL TO EXPLORE">مرر لاكتشاف المزيد</span>
+        <div class="scroll-line"></div>
+        <span>2026</span>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading reveal">
+        <span class="section-label">01 / ABOUT</span>
+        <h2 data-ar="من أنا؟" data-en="Who Am I?">من أنا؟</h2>
+        <p data-ar="التكنولوجيا ليست مجرد أكواد، بل طريقة لصناعة مستقبل أفضل."
+           data-en="Technology is not just code. It is a way to create a better future.">
+          التكنولوجيا ليست مجرد أكواد، بل طريقة لصناعة مستقبل أفضل.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-main glass reveal">
+          <span class="big-quote">“</span>
+          <h3 data-ar="أؤمن أن كل فكرة عظيمة تبدأ بخطوة." data-en="Every great idea starts with one step.">
+            أؤمن أن كل فكرة عظيمة تبدأ بخطوة.
+          </h3>
+          <p data-ar="أنا محمد مصطفى، مهتم بتطوير المواقع والبرمجة والتكنولوجيا والذكاء الاصطناعي. أعمل على بناء مشروعات رقمية لها هدف حقيقي، وأتعلم باستمرار لتطوير مهاراتي وتحويل أفكاري إلى تجارب مفيدة."
+             data-en="I'm Mohamed Mostafa, interested in web development, programming, technology and AI. I work on meaningful digital projects and continuously improve my skills to turn ideas into useful experiences.">
+            أنا محمد مصطفى، مهتم بتطوير المواقع والبرمجة والتكنولوجيا والذكاء الاصطناعي. أعمل على بناء مشروعات رقمية لها هدف حقيقي، وأتعلم باستمرار لتطوير مهاراتي وتحويل أفكاري إلى تجارب مفيدة.
+          </p>
+          <div class="about-tags">
+            <span>Technology</span><span>Creativity</span><span>Innovation</span>
+          </div>
+        </div>
+
+        <div class="about-side reveal">
+          <div class="info-card glass">
+            <span class="info-icon">⌘</span>
+            <h3 data-ar="التطوير" data-en="Development">التطوير</h3>
+            <p data-ar="بناء مواقع وتجارب رقمية" data-en="Building digital experiences">بناء مواقع وتجارب رقمية</p>
+          </div>
+          <div class="info-card glass">
+            <span class="info-icon">✧</span>
+            <h3 data-ar="الإبداع" data-en="Creativity">الإبداع</h3>
+            <p data-ar="أفكار جديدة وحلول مبتكرة" data-en="New ideas and innovative solutions">أفكار جديدة وحلول مبتكرة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-label">02 / SELECTED WORK</span>
+        <h2 data-ar="مشروعاتي" data-en="Featured Projects">مشروعاتي</h2>
+        <p data-ar="أفكار أعمل على تحويلها إلى تجارب رقمية حقيقية."
+           data-en="Ideas I'm turning into real digital experiences.">
+          أفكار أعمل على تحويلها إلى تجارب رقمية حقيقية.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1000&auto=format&fit=crop&q=85" alt="Education project" loading="lazy">
+            <span class="project-index">01</span>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">EDTECH / EDUCATION</div>
+            <h3>AL-EBYARI FOR EDUCATION</h3>
+            <p data-ar="منصة تعليمية تهدف إلى تطوير تجربة التعلم وإدارة المحتوى التعليمي."
+               data-en="An educational platform designed to improve learning experiences and educational content management.">
+              منصة تعليمية تهدف إلى تطوير تجربة التعلم وإدارة المحتوى التعليمي.
+            </p>
+            <a href="https://al-ebyarilearn.base44.app" target="_blank" rel="noopener" class="project-link">
+              <span data-ar="زيارة المشروع" data-en="Visit Project">زيارة المشروع</span> ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?w=1000&auto=format&fit=crop&q=85" alt="Historical project" loading="lazy">
+            <span class="project-index">02</span>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">DIGITAL / HISTORY</div>
+            <h3>OCTOBER VICTORY</h3>
+            <p data-ar="مشروع رقمي تفاعلي للتعريف بتاريخ نصر أكتوبر وتقديم المحتوى التاريخي."
+               data-en="An interactive digital project exploring the history of the October Victory.">
+              مشروع رقمي تفاعلي للتعريف بتاريخ نصر أكتوبر وتقديم المحتوى التاريخي.
+            </p>
+            <a href="https://moh2982160-jpg.github.io/october-victory/" target="_blank" rel="noopener" class="project-link">
+              <span data-ar="زيارة المشروع" data-en="Visit Project">زيارة المشروع</span> ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card project-placeholder reveal">
+          <div class="project-image placeholder-art">
+            <div class="placeholder-symbol">✳</div>
+            <span class="project-index">03</span>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">COMING NEXT</div>
+            <h3>FUTURE PROJECT</h3>
+            <p data-ar="مساحة لمشروعك القادم. سيتم تحديثها عند إطلاقه."
+               data-en="A space for your next project. Coming soon.">
+              مساحة لمشروعك القادم. سيتم تحديثها عند إطلاقه.
+            </p>
+            <span class="project-link">IN DEVELOPMENT</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="section-heading reveal">
+        <span class="section-label">03 / CAPABILITIES</span>
+        <h2 data-ar="مهارات واهتمامات" data-en="Skills & Interests">مهارات واهتمامات</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-item glass reveal"><span>01</span><strong>HTML & CSS</strong><small>Web Design</small></div>
+        <div class="skill-item glass reveal"><span>02</span><strong>JavaScript</strong><small>Web Development</small></div>
+        <div class="skill-item glass reveal"><span>03</span><strong>Artificial Intelligence</strong><small>AI & Innovation</small></div>
+        <div class="skill-item glass reveal"><span>04</span><strong>UI / UX</strong><small>Digital Experiences</small></div>
+        <div class="skill-item glass reveal"><span>05</span><strong>Problem Solving</strong><small>Creative Thinking</small></div>
+        <div class="skill-item glass reveal"><span>06</span><strong>Technology</strong><small>Continuous Learning</small></div>
+      </div>
+      <p class="skills-note" data-ar="المهارات والاهتمامات المذكورة تعبر عن مجالات أتعلمها وأطور نفسي فيها."
+         data-en="These skills and interests represent areas I am learning and developing.">
+        المهارات والاهتمامات المذكورة تعبر عن مجالات أتعلمها وأطور نفسي فيها.
+      </p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-box reveal">
+        <span class="section-label">04 / LET'S CONNECT</span>
+        <h2 data-ar="لديك فكرة؟<br>لنبنِ شيئًا رائعًا." data-en="Have an idea?<br>Let's build something great.">
+          لديك فكرة؟<br>لنبنِ شيئًا رائعًا.
+        </h2>
+        <p data-ar="يسعدني التواصل ومناقشة الأفكار والمشروعات التقنية."
+           data-en="I'm open to connecting and discussing creative technology projects.">
+          يسعدني التواصل ومناقشة الأفكار والمشروعات التقنية.
+        </p>
+        <a href="mailto:YOUR_EMAIL@example.com" class="btn btn-primary">
+          <span data-ar="راسلني الآن" data-en="Send Me an Email">راسلني الآن</span> ↗
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="brand">MM<span>.</span></a>
+    <p>© 2026 Mohamed Mostafa. <span data-ar="جميع الحقوق محفوظة." data-en="All rights reserved.">جميع الحقوق محفوظة.</span></p>
+    <a href="#home" class="back-top">↑</a>
+  </footer>
+</body>
+</html>
